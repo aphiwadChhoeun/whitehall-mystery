@@ -1,0 +1,31 @@
+Fogbound — Riverside map, seed 1892
+
+CHECKS
+  [PASS] Locations ~189 — 189
+  [PASS] Fugitive graph connected
+  [PASS] Inspector graph connected
+  [PASS] No location with < 2 streets — min 2
+  [PASS] Map is planar (no crossing streets) — 0 crossings
+  [PASS] 6 muster points
+  [PASS] Every water block has >= 2 waterside locations — 4, 5, 6, 4
+  [PASS] Every quadrant has >= 15 open locations — NW 19, NE 28, SW 34, SE 32
+  [PASS] House blocks hold <= 8 locations — max 8
+
+STATS
+  counts: {"open":113,"guarded":57,"waterside":19}
+  crossings: 256
+  junctionCrossings: 31
+  avgStreetsPerLocation: 2.92
+  avgFugitiveNeighbours: 3.62
+  avgInspectorRange: 2.15
+  avgInspectorNeighbours: 4.66
+  houseBlocks: 86
+  houseBlockSizes: {"3":43,"4":16,"5":15,"6":5,"7":1,"8":6}
+  waterBlocks: 4
+  watersidePerWaterBlock: [4,5,6,4]
+  openByQuadrant: {"NW":19,"NE":28,"SW":34,"SE":32}
+  crossQuadrantOpenPairs: 4722
+  pairsReachableIn15: 4158 (88.1%)
+  longestCrossQuadrantOpenPair: 22
+  openLocationsWithA12to15MoveRival: 113 of 113
+  distanceHistogram: {"1":7,"2":22,"3":47,"4":73,"5":111,"6":168,"7":250,"8":335,"9":401,"10":474,"11":508,"12":516,"13":494,"14":426,"15":326,"16":239,"17":149,"18":84,"19":46,"20":31,"21":13,"22":2}
