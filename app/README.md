@@ -20,6 +20,29 @@ Other commands:
 - `npm test` runs the unit tests and simulates AI-vs-AI games.
 - `npm run build` typechecks and builds a production bundle into `dist/`.
 
+## Deploy to Cloudflare
+
+The game is a static site, served by Cloudflare Workers static assets. The settings are in `wrangler.jsonc`. Deploying needs Node 22.19 or later and a Cloudflare account.
+
+**From your computer** (in this folder). Log in once, then deploy:
+
+```powershell
+npx wrangler login
+```
+
+```powershell
+npm run deploy
+```
+
+**On every push to GitHub.** In the Cloudflare dashboard, create a Worker by importing the repository, and use these settings:
+
+| Setting | Value |
+|---|---|
+| Worker name | `fogbound` (must match `name` in `wrangler.jsonc`) |
+| Root directory | `app` |
+| Build command | `npm run build` |
+| Deploy command | `npx wrangler deploy` |
+
 ## Modes
 
 | Mode | Who plays |

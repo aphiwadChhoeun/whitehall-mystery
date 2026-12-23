@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Becomes the address: https://fogbound.<your-subdomain>.workers.dev
+  "name": "fogbound",
+  "compatibility_date": "2026-12-01",
+  // Static site only: Cloudflare serves the Vite build, with no Worker code.
+  "assets": { "directory": "./dist" }
+}
